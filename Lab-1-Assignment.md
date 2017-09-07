@@ -54,9 +54,9 @@ The second line looks to see if the number is divisible by 5 (if yes, the modulu
 
 Here are two screen shots of the first and last parts of the program run:
 ![Task-3-run-top](https://github.com/eldq5d/UMKC-490-Python/blob/master/Lab1/Images/Lab%201%20Task%203%20run%20Top.png?raw=true)
-* 
-* 
-* 
+.
+.
+.
 ![Task-3-run-bottom](https://github.com/eldq5d/UMKC-490-Python/blob/master/Lab1/Images/Lab%201%20Task%203%20run%20Bottom.png?raw=true)
 
 ## ICE 5 from 9/1 : Draw a Game Board#
