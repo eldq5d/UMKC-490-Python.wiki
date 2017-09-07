@@ -9,3 +9,4 @@ Read a file which includes at least two paragraphs. Calculate the word frequency
 
 The following are screenshots of the program.
 
+![Task-1-code](https://github.com/eldq5d/UMKC-490-Python/blob/master/Lab1/Images/Lab1%20Task%201%20code.png?raw=true)
