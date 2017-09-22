@@ -32,6 +32,14 @@ Your code should have:
 1. Multiple Inheritance at least once
 1. Instances of all classes showing the relationship between them
 
+Here is the code for the program:
+![lab2.3](https://github.com/eldq5d/UMKC-490-Python/blob/master/Lab2/WikiImages/Lab%202.3.png?raw=true)
+![lab2.3(1)](https://github.com/eldq5d/UMKC-490-Python/blob/master/Lab2/WikiImages/Lab%202.3(1).png?raw=true)
+
+You can see in the code that there are 5 distinct classes - Person, Passenger, Employee, Flight, and Baggage. Passenger and Employee are both subclasses of Person, and Baggage is a subclass of both Person and Flight.
+
+At the end of the code, we create instances for each class showing how they're all related and then print a couple for demonstration:
+![lab2.3-run](https://github.com/eldq5d/UMKC-490-Python/blob/master/Lab2/WikiImages/Lab%202.3%20-%20run.png?raw=true)
 
 ## Task 4 #
 Task: Using Numpy, create random vector of size 15 and replace the maximum value by 100.
