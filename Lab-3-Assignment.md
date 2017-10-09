@@ -4,8 +4,14 @@ Task: Pick a dataset and make one prediction model using Linear regression.
 For this task, I chose to work with the diabetes database. See code below:
 ![](https://github.com/eldq5d/UMKC-490-Python/blob/master/Lab%203/Wiki%20Images/Lab%203.1%20-%20code.png?raw=true)
 
+When the program runs, you get a nice pretty graph demonstrating the linear regression model:
+![](https://github.com/eldq5d/UMKC-490-Python/blob/master/Lab%203/Wiki%20Images/Lab3.1%20-%20run.png?raw=true)
+
 ## Task 2 #
 Task: Implement K-means clustering on provided customers.csv file into five clusters.
+
+For this task we were given a file in class which had a lot of extraneous information. Before uploading it, I stripped out a lot of the information to make it easier for handling with the K-means clustering. Here is the code:
+![](https://github.com/eldq5d/UMKC-490-Python/blob/master/Lab%203/Wiki%20Images/Lab%203.2%20-%20code.png?raw=true)
 
 ## Task 3 #
 Task: Implement SVM classification
