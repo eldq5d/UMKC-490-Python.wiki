@@ -1,6 +1,8 @@
 ## Task 1 #
 Task: Pick a dataset and make one prediction model using Linear regression.
 
+For this task, I chose to work with the diabetes database. See code below:
+![](https://github.com/eldq5d/UMKC-490-Python/blob/master/Lab%203/Wiki%20Images/Lab%203.1%20-%20code.png?raw=true)
 
 ## Task 2 #
 Task: Implement K-means clustering on provided customers.csv file into five clusters.
