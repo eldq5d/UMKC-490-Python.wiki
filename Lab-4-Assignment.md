@@ -1,4 +1,4 @@
-## Deep Learning Programming Assignment 1#
+## Deep Learning Programming Assignment 1 #
 
 Task: Implement Logistic regression with a data set that was not used in class
 
