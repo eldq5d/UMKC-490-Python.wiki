@@ -2,6 +2,8 @@
 
 Task: Implement Logistic regression with a data set that was not used in class
 
+_This is just a brief walk-through of the objective and the code; for more details please reference the report located in the [Lab 4 folder](https://github.com/eldq5d/UMKC-490-Python/tree/master/Lab4)_
+
 We covered linear regression in class and were asked to do logistic on our in this exercise. My partner and I chose to use the MNIST (Mixed National Institute of Standards and Technology) dataset (hosted on [Yann LeCun's website](http://yann.lecun.com/exdb/mnist/)) and implement softmax (mulitnomial logistic) regression on the data.
 
 Below is a snippet of the data from MNIST:
